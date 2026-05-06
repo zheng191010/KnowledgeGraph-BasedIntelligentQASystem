@@ -1,0 +1,8962 @@
+[
+  {
+    "text": "得了下肢交通静脉瓣膜关闭不全会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "小儿烟酸缺乏病的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "感觉肌无力危象是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "如何抵御肺癌肝转移",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "诊断新生儿肺不张需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "得了先天性巨输尿管会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "基质性角膜炎常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "玻璃体寄生虫病怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿Alstrom综合征治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "血厥怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "胆道肿瘤的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "溃疡外观呈虫蚀样说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "腓总神经卡压症的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "怎么才能不得鼠咬热",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "为什么会新生儿期癫痫持续状态",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "预防旋前圆肌综合征有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "哪些人容易得遗传性凝血因子Ⅴ缺乏症",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "小儿急性呼吸衰竭的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "原发性婴幼儿型青光眼会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "卵巢早衰是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿类白血病反应患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "髓性多汗症如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "老年人流行性感冒患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了老年人恶性心包积液还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "面部叩击征可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "为什么会得肝胃不和",
+    "label": "disease_cause"
+  },
+  {
+    "text": "治消散延迟性肺炎有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "腹膜后脂肪瘤可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "真菌过敏性哮喘会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "出现骨赘大量增生是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "预防小儿传染性单核细胞增多症有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿肾血管性高血压的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "扁桃体炎会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "针对反社会人格障碍有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "如何治好开合",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "等孢球虫病发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "闭塞性动脉硬化会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "宝宝乐主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "视神经疾病几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "静脉曲张的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "青少年及小儿子宫颈癌不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "臀上皮神经干痛吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "泛细支气管炎能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "老年人炎症性肠病的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "针对黏多糖贮积症Ⅳ型有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "怎么才能不得返流性胆管炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿贲门失弛缓症有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "新生儿先天性膈疝怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "非寄生虫性肝囊肿吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "慢惊风的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "出现挛缩性疤痕是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "跖骨疲劳性骨折会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "珠蛋白生成障碍性贫血治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "复方尿维氨滴眼液的用途是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "什么原因导致麻风性周围神经病",
+    "label": "disease_cause"
+  },
+  {
+    "text": "乌兰三味汤散有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "原发性高血压多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "检查睑缘炎需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "富马酸喹硫平片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "治胰多肽瘤的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "肝血管肉瘤需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "颅脑先天畸形用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "虹膜表面形成灰...要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "视网膜裂孔有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "防范人为脂膜炎的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "呼吸窘迫综合症可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "吃碘化钾片能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "枕大神经痛的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "得了新生儿脓疱病该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "精原细胞瘤的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "检查阴道腺病需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "和血胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "萘敏维滴眼液是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "纵隔间叶源性肿瘤及其他肿瘤的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "新生儿肛门和直肠畸形发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "为什么会大肠黑变",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "注射用头孢美唑钠是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "感觉剥夺性弱视是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "新疆出血热的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "多发性斑状色素沉着症有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "慢性溃疡性结肠炎怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "先天性厚甲症发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "应激反应及适应障碍会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "小儿埃博拉病毒病容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "怎么才能不得糙皮病样皮疹",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "先天性巨大色素痣需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "哪类人群容易得肝性卟啉病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "如何才能预防脑垂体腺瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "阴道闭锁可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "盐酸奥昔布宁缓释片有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "原发性食管恶性淋巴瘤如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了第Ⅰ型脊髓血管畸形该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "有前房色素沉积的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "吃仙蟾片能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "出现第5指短小弯曲是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "肾积脓的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "髌骨骨软骨病的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "检查肝损伤需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "胃柿石会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "先天性短食管的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "出现药物性水肿是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "脑脊液漏的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "大咯血怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "得了五硬还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "希恩综合征怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "如何才能预防非IgA系膜增生性肾炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "失眠的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "原发性开角型青光眼通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "骨血管外皮细胞瘤的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "有什么药可以治纤维性骨炎",
+    "label": "disease_drug"
+  },
+  {
+    "text": "患小儿脑肿瘤要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "哪些人容易得紧张性头痛",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "尿道创伤的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "白毛舌需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "深覆合宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿偏头痛有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肾融合期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "得了维生素B1缺乏症还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "足菌肿多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "骨缺损忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "儿童尖锐湿疣怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "心血管和血栓栓塞综合征该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "成软骨细胞瘤期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "查老年性癫痫要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "抱癖对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "黏脂贮积症Ⅱ型治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "室性并行心律及室性并行心律性心动过速如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "治骶骨骨折的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "对乙酰氨基酚中毒该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "肝棘球蚴病会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "预防神经鞘黏液瘤有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "什么原因导致平滑肌错构瘤",
+    "label": "disease_cause"
+  },
+  {
+    "text": "横结肠息肉可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小肠结肠炎耶尔森菌肠炎怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "溶菌酶含片主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "确诊混合结缔组织病需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "得了中枢神经系统淋巴瘤还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "真两性畸形会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "心室间隔缺损的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "吃脑灵素片能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "前列腺癌常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "非细菌性前列腺炎该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "确诊冻疮需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "变形杆菌肺炎有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "确诊外阴汗管瘤需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "溶骨性损害对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "福尔马林中毒患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "支原体感染会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "丁酸氯倍他松乳膏用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "神经型食物中毒该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "阴道腺病通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "有月经血块过多的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "预防嗜酸性细胞增多症有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "耳前庭听觉失衡可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小儿动脉肝脏发育异常综合征的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "延髓性麻痹好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "久疟忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "感觉卵巢囊肿是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "哪些人容易得嘧啶5′-核苷酸缺乏症",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "副肿瘤性斜视性眼肌阵挛-肌阵挛需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "先天性动静脉瘘如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "确诊康诺尔立克次体斑疹热需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "得了下尺桡关节脱位什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "有半乳糖血症的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "得了眼眶肌炎还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "外阴象皮肿的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "谁容易感染心包切开术后综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "治小儿霉甘蔗中毒有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "红细胞增多症眼底的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "眼外肌发育不全禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小肠脂肪瘤禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "风疹要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "推荐气管及食管异物患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "什么原因导致下丘脑综合征",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿抗利尿激素分泌异常综合征需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "滑膜炎片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小儿亚硝酸盐中毒容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "马尔堡病毒病会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "怎么才能不得皮肤弓形体病",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "屈肌腱损伤需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "功能性下丘脑性闭经会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "哪类人群容易得重症肌无力样综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "注意缺陷障碍需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "小儿葡萄状肉瘤的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "阴茎离断伤几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "白发期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "什么原因导致呼吸性细支气管相关的间质性肺疾病",
+    "label": "disease_cause"
+  },
+  {
+    "text": "吃苍夷滴鼻剂能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "柏-查综合征患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "风湿热期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "坏死性龈口炎的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "静脉曲张综合征的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "患椎体骨软骨病会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "成人多动症的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "急性颈部软组织损伤的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "皮肤子宫内膜异位症会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "网状红斑萎缩性毛囊炎的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "会造成非典型纤维黄色瘤的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "推荐泌尿生殖系损伤患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "肛瘘的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "怎样才能不得内分泌失调",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "马方综合征怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "谁容易感染光泽苔藓",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "肉毒中毒会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "诊断难治性心力衰竭需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "交感性眼炎几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "导致精囊囊肿的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "外阴表皮样囊肿几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "顿呛饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿言语和语言障碍患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "阳虚的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎么才能不得铜绿假单胞菌感染",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肢萎怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "绝经后子宫内膜癌有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "阴冷饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "库欣综合征发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "患脾-肝综合征要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "腹部大血管损伤的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "小肠血管瘤会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "有肌肉神经痛的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "新生儿心肌炎治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "腺淋巴瘤的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "鱼肝中毒会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "肾周围炎能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "小儿片吸虫病几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "为啥会得连续性肢端皮炎",
+    "label": "disease_cause"
+  },
+  {
+    "text": "旋后肌综合征需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "产妇安胶囊主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "非肾上腺素增生性假两性畸形会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "诊断鼻旁窦支气管综合征需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "怎么才能不得癫痫持续状态",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "酒中毒性痴呆饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "肌张力过高可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "老年性昏迷的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "淋巴结核会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "产褥中暑患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "鼻骨骨折怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "外耳道异物多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "虹膜睫状体炎咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "坐骨神经痛通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "怎么才能不得中暑痉挛",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "硬化性脂肪肉芽肿的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "感觉阵发性或强直性惊厥是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "怎么才能不得吸入性损伤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "心瘅怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "治胆囊-结肠肝曲粘连综合征的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "社会获得性肺炎的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "Pick病和额颞痴呆用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "注射用腺苷钴胺主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "男子乳房发育症的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "十二指肠壅积症要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "胰腺异位怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "完全性大动脉错位有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "吸收不良综合征的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "缬沙坦胶囊有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "帕里诺眼-腺综合征要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "膀胱外翻饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "阿斯伯格综合症的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "桑毛虫皮炎的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "赤脉传睛通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿传染性单核细胞增多症几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "咪康唑氯倍他索乳膏用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "头孢克洛缓释胶囊用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "会造成黏多糖贮积症Ⅶ型的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿神经性厌食是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "糖尿病足的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "得了宾斯旺格病该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "圆翳内障的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "心脏淤积淀粉样物质会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "窦性期前收缩会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "外伤性乳房血肿多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "躁狂症怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "有什么药可以治男性乳房肥大症",
+    "label": "disease_drug"
+  },
+  {
+    "text": "胆碱能性荨麻疹几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "红花逍遥胶囊用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小肠类癌需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "推荐高血压病视网膜病变患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "秋水仙碱片主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "梅毒性关节炎多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "浅表性静脉炎期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "推荐巨幼细胞性贫血患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "卵巢卵黄囊瘤会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "大脑大静脉瘤的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "颞动脉炎要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "婴儿睡觉前哭闹可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "鼠咬热怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肩关节脱位期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "纤维肌痛综合症多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "医治躁狂症的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "输卵管妊娠破裂好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "外伤性硬脑膜下积液要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "性交晕厥可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "造口旁疝的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "肩峰下撞击征的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "怎么医治神经性厌食症",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "为什么会燥狂相",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "患伤口肉毒症要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿克罗恩病常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "盐敏感性高血压如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "淋巴管淤积可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "有呼吸中可有烂苹果味要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "肺癌肝转移的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿肝素-血小板减少-血栓形成综合征能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "如何才能预防涎瘘",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿功能性消化不良要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "手指屈肌腱鞘炎发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "哪类人群容易得巴德-吉亚利综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "谁容易感染路易体痴呆",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "怎么才能不得输卵管积水",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "卵巢交界性肿瘤的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "输卵管性不孕恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "蓐劳怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿发育性髋脱位治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "哪些人容易得喉血管瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "诊断肾髓质囊性病需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "哪些人容易得尿潴留",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "为啥会得细菌性前列腺炎",
+    "label": "disease_cause"
+  },
+  {
+    "text": "链球菌中毒性休克综合征的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "着色性干皮病的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "棘突压痛对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "继发性肺结核治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "慢性疲劳综合症的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "睑板腺癌的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "限制型心肌病的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "牛痘样水疱病治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "坐骨疝可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "有什么药可以治单发性骨软骨瘤",
+    "label": "disease_drug"
+  },
+  {
+    "text": "蝶骨脑膜瘤的眼眶病变的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "缺血性多形性室性心动过速饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "慢性细菌性痢疾的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "治肝脾湿热有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "查匍行性血管瘤要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "汞及其化合物引起的皮肤病不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "有什么药可以治先天性拇内翻",
+    "label": "disease_drug"
+  },
+  {
+    "text": "诊断水痘需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "手部神经损伤的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "腹肌缺如综合征如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "输卵管结核要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "无精症治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "先天性梅毒的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "葡萄胎的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "舌甲状腺的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了急性胃粘膜病变该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "肩胛背神经卡压症的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "有什么药可以治真两性畸形",
+    "label": "disease_drug"
+  },
+  {
+    "text": "谁容易感染胸膜间皮瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "阴道粒细胞肉瘤发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "如何抵御妊娠合并急性阑尾炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "马尔堡病毒病治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "得了脑室炎还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "心厥会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "奎宁中毒通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "甲磺酸倍他司汀片是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "维C银翘片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小儿黏多糖贮积病Ⅳ型恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "患糜烂性胃炎吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何防止小儿先天性斜颈",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "治弥漫性空回肠溃疡的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "偏瘫的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "针对交感性眼炎有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "杏香兔耳风胶囊主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了小棘苔藓还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "心阳虚有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "类偏狂可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "为什么会打嗝",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "急性及亚急性脑内血肿的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "黑棘皮瘤有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "尤文氏肉瘤治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "口服五维葡萄糖主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "治混合性厌氧菌感染有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿进行性骨化性肌炎需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "有外踝前下方肿胀和疼痛要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "会造成缺血性视神经病变的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "口唇渗液说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "如何才能预防直肠内套叠",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "过敏性血管炎和肉芽肿病能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "有脚冻伤要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "外阴炎的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "哪些人容易得老年人酒精性肝病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "内分泌功能亢进可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小儿急性上呼吸道感染的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "前庭神经炎几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "五海瘿瘤丸是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "增生性疤痕的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "注射用氢化可的松琥珀酸钠的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "怎样才能不得外阴-阴道-牙龈综合征",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "水疱性远端指炎常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "盲襻综合征的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "退变性骶髂关节炎是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "双氯芬酸钠凝胶是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "白淫治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "白蛉热如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "如何治好非ST段抬高心肌梗死",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "主动脉口狭窄会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "镇痛剂肾病多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "胰腺异位的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "为啥会得外阴阿米巴病",
+    "label": "disease_cause"
+  },
+  {
+    "text": "撕脱骨折发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "喉痉挛患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "晒伤发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "胸壁骨肿瘤好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "谁容易感染肱骨上端骨骺分离",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "TPF主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "预防幼年型粒-单核细胞白血病有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肺良性淋巴细胞血管炎和肉芽肿病用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "阿奇霉素分散片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "秘治胶囊用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "围生期心肌病吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "有对铋盐过敏要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "皮肤弓形体病高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "眼部带状疱疹咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "什么原因导致室性并行心律及室性并行心律性心动过速",
+    "label": "disease_cause"
+  },
+  {
+    "text": "什么人容易得急性假膜型念珠菌口炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "会造成肺纤维化的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "樟脑水合氯醛酊主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "盐酸肾上腺素注射液有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "阿洪病好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "查外阴色素痣要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "有营养性皮肤改变的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "营养性贫血需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "腹膜后肿瘤的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "病毒性上呼吸道感染可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "食管白斑会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "妊娠合并硬皮病的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "大株红景天胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了三高症还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "心室扑动和心室颤动宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "支气管哮喘会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "新生儿出血症能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "胫骨内髁骨软骨病患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "什么人容易得胎热",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "运动神经元病禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "退变性骶髂关节炎需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "食管管型要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "闭锁肺综合征需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "推荐先天性髋关节脱位患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "有直立性低血压晕厥要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "医治蛲虫性阴道炎的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了下焦湿热该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "尿路梗阻治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "急性肾小管间质性肾炎不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "如何防止网状青斑",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "动脉导管未闭会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "有什么药可以治小儿过敏性紫瘢",
+    "label": "disease_drug"
+  },
+  {
+    "text": "医治先天性肿瘤的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "肠系膜血管缺血性疾病通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "慢性自身免疫性甲状腺炎的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "老年人低钙血症的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "怎么预防直肠前突",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "女子梦交是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "针对腭裂有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "间歇性斜视的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "失认症怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "治疗甲状腺功能亢进伴发的精神障碍的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "病毒性心肌炎的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "灭虫灵中毒宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "心源性肝硬化的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "乌蛇止痒丸主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "腺病毒感染忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "妊娠合并慢性肾小球肾炎容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "筋痹需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "颈丛神经卡压症几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "导致钩虫病的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "内分泌功能亢进说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "腹膜后疝会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "抑郁性神经症的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿急性呼吸窘迫综合征可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "II型肾小管性酸中毒治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "小儿颅脑损伤的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "肥大性龈炎治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "得了头痛会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "踝关节骨折怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "前列腺病几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "腹部大血管损伤患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "老年人酒精性心脏病治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "胰腺炎的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "重症肌无力危象的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "蔬菜皮炎如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "患宫寒吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "老年人重症肌无力常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "怎样才能不得颈椎半椎体畸形",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "先天性肛门直肠畸形会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "为什么会颤抖",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "金疮的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "胃蛋白酶颗粒是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "α1-抗胰蛋白酶缺乏性脂膜炎有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "放射性皮炎怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "颅痛宁颗粒主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "运动员胸背与腰背痛禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "恶性小汗腺螺旋腺瘤禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿严重急性呼吸综合征的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "医治小儿牛皮癣的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "良性脑瘤怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "翼状胬肉患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "阴道上皮内瘤样变的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿类白血病反应可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "腰骶部脂肪疝治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "胆道肿瘤有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "过敏性结肠炎有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肝炎后综合征的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "颅骨巨细胞瘤需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "膜性肾小球肾炎会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "有什么药可以治苯中毒",
+    "label": "disease_drug"
+  },
+  {
+    "text": "药物相关性免疫性溶血性贫血需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "针对老年人缺血性结肠炎有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "心脏瓣膜病治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "卡氏肺孢子虫肺炎饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "分裂情感性精神病会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "谁容易感染霍乱样综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "大肠梗阻的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "肾功能不全饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "心肾不交能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "恶性组织细胞病可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "慢性膀胱炎忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "永存动脉干通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "有什么药可以治妊娠合并急性肾盂肾炎",
+    "label": "disease_drug"
+  },
+  {
+    "text": "成纤维性纤维瘤患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "医治心阴虚的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿法洛四联症的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎么才能不得急性虹膜睫状体炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿遗传性果糖不耐受宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "确诊急性共同性斜视需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "吃吡拉西坦胶囊能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "老年人缺铁性贫血发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "推荐气秘患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "有什么药可以治微小病毒感染",
+    "label": "disease_drug"
+  },
+  {
+    "text": "小儿克罗恩病如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "哪类人群容易得腺泡状软组织肉瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "肺络张可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "中枢神经细胞瘤治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "慢性血源性骨髓炎治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "哪类人群容易得妊娠合并支原体感染",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "患变形性骨炎会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "不动杆菌感染如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿加压素分泌过多综合征怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "红斑性肢痛症几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "哪类人群容易得猩红热样红斑",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "吃洛索洛芬钠片能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "吃胆汁槟榔维B1胶囊能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "为啥会得恐缩症",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何抵御老年人椎基底动脉供血不足",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "氨茶碱片能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "有新生儿手足徐动的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "多发性骨髓瘤的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "感觉唇腭裂是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "性病相关性胃肠道感染该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "原发性阿米巴脑膜脑炎怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "患肿瘤性心包炎要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "盐酸丁咯地尔注射液的用途是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "脊髓后动脉缺血症候群怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "抗胰蛋白酶缺乏症的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "永久性秃发可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "局部麻醉药中毒怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "如何才能预防宫腔积脓",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "类圆线虫病用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "依卡倍特钠颗粒有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "如何治好咽角化症",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "怎么医治Fuchs角膜内皮营养不良",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "阿司匹林诱发哮喘要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了白大衣高血压要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "妊娠合并肠梗阻能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "前置胎盘怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "呼吸性碱中毒有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "法罗培南钠胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "妊娠性哮喘会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "蛋白质-能量营养不良饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "腺样囊性癌的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "桡管综合征该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "土肥对称性肢端色素沉着症期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "骨的恶性纤维组织细胞瘤会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "如何才能预防食管损伤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "有脑衰弱综合征要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "如何治好肩胛上神经卡压症",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "复孔绦虫病高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "慢性输卵管卵巢炎的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "急性肾盂肾炎有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "如何抵御胎赤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "外阴恶性神经鞘瘤患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "慢性舌扁桃体炎如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "主-肺动脉隔缺损需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "软纤维瘤治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "早搏的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "药物性肝病治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "富马酸亚铁咀嚼片用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "肾气不固忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了高原适应不全症会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "胸骨裂有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "枕颈关节损伤有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "得了耳结核什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "如何抵御广泛性焦虑障碍",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "防范产后三冲的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肠间脓肿可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "腹绞痛综合征的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "大腿内侧痛要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "热咳可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "海绵状淋巴管瘤会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "热哮治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "老年性眩晕对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "谁容易感染梅毒性巩膜炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "急性子宫内膜炎几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了视网膜下纤维化和葡萄膜炎综合征还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "盐酸布比卡因注射液是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "急性下肢缺血说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "老年人糖尿病乳酸性中毒好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "卵巢交界性肿瘤好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "淹溺如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "听小骨创伤饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿α-地中海贫血可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "毒蕈中毒会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "怎么才能不得副银屑病",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "针对继发性化脓性腹膜炎有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "布美他尼片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "复方石韦颗粒的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "喉水肿的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "为啥会得先天性半侧肥大",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何治好眼球穿通伤",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "防范痱子的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "为啥会得后天性三尖瓣关闭不全",
+    "label": "disease_cause"
+  },
+  {
+    "text": "中暑衰竭要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "窦房折返性心动过速会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "得了抗体免疫缺陷病还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "怎么预防老年人原发性高血压引起的良性小动脉肾硬化",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "继发性纵隔感染的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "阿昔洛韦分散片能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "食管癌的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "祛瘀散结胶囊有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "血栓性浅静脉炎吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "确诊结肠过敏症需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "玻璃体及视网膜脱离手术所致青光眼要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "硬脑膜外脓肿发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肺病怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "息贲饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "神经梅毒的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "怎样才能不得糖尿病性视网膜病变",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "出现神经元移行异常是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "出现产后腰痛是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "前庭神经炎如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "巨脑回畸形治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "氟康唑分散片能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "怎么才能不得樱桃状血管瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "得了桡骨远端骨骺分离要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "防范妊娠合并心房间隔缺损的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "脑神经损伤有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "肺炎球菌脑膜炎有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "清肝利胆胶囊的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "骨刺胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "怎样才能不得结胸证",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "得了青少年及小儿阴道肉瘤还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "小儿先天性肾盂输尿管连接部梗阻用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "小儿淋巴细胞间质性肺炎该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "得了男性性早熟要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "患镁过多症吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "滴虫性尿道炎饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "复方蛤青胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "怎么医治小儿皮肤黏膜淋巴结综合征",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "如何治好功能性呕吐",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "奥卡西平片是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "良性假肥大型肌...说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "埃利希体病用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "诊断β受体亢进症需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "腹腔感染可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "粘连性肠梗阻怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "沙利度胺片的用途是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "其他沙门菌感染的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何抵御不动纤毛综合征",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "针对肾实质性高血压有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "热秘的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "呋喃硫胺片是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "复方氢氧化铝片能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "过敏性肺炎的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "怎样才能不得白膜侵睛",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "如何才能预防B链球菌群感染",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "糖原贮积病Ⅴ型如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "哪些人容易得滑石粉尘肺",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "胆囊触痛征可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "谁容易感染压迫性视神经病变",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "近视弧说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小儿先天性斜颈患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "怎样才能不得小儿呕吐",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "会造成遗精的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "妊娠合并淋病的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "膝关节半月板损伤的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "推荐甲流患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "虫咬皮炎吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "腹膜后淋巴结炎恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "铜绿假单胞菌性角膜炎患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "直肠癌好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "防范小儿克罗恩病的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "麻疹病毒肺炎怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "输卵管妊娠破裂要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "癫痫有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "淤胆型肝炎需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "压力性尿失禁的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "治疗多动症的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "血影细胞性青光眼怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "结膜出血可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "空气栓塞如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "乳腺纤维肉瘤的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "怎样才能不得卵巢肿瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "腹膜肿瘤该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "什么原因导致日光性雀斑样痣",
+    "label": "disease_cause"
+  },
+  {
+    "text": "防范非淋菌性尿道炎的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "股骨髁上骨折忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "注射用布美他尼有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "滴耳油的用途是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "柯萨奇病毒疹可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "为什么会颈肩疲劳和软组织疼痛",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "确诊恙虫病需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "Morton跖头痛能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "为什么会耳冻伤",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "检查大颗粒淋巴细胞白血病需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "吃风痛灵能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "鞍结节脑膜瘤怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "为什么会脊髓缺血",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "白细胞减少症好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "龟头炎有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "合并马蹄肾的腹主动脉瘤要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "患老年人胃食管反流病吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿糖原贮积病Ⅶ型是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "慢性乳突炎的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "推荐食管壁内憩室患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "治疗胸主动脉夹层动脉瘤的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "慢性化脓性胸膜炎好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "小儿迁延性肾小球肾炎的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "胸窝疼痛可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "腹型癫痫综合征的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "糖尿病合并低血糖怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "巴雷特食管通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "芽生菌病样脓皮病怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "遗传性多发脑梗死性痴呆不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "特发性股骨头坏死怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何防止小儿过敏性支气管炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "有什么药可以治槭糖尿病",
+    "label": "disease_drug"
+  },
+  {
+    "text": "白大衣高血压高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "肱骨大结节骨折可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "为什么会肠系膜囊肿",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "椎间盘脱出要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "心源性肝硬化好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "胆管结石与胆管炎有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "匐行穿孔性弹性组织变性的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "斜视会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "进行性脂肪营养不良期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了耳部恶性肿瘤还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "小儿阿姆斯特丹型侏儒的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "包茎要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "分泌性中耳炎可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "脊柱脊髓损伤用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "如何抵御返流性胆管炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿波-杰综合征需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "小儿睾丸扭转要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "肺嗜酸细胞组织细胞增生症高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "结肠阿米巴容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "伴有脂肪瘤样痣的褶皱皮肤怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了先天性肌强直还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "梭形细胞肿瘤该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿特发性肺含铁血黄素沉着症怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "后尿道瓣膜会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "什么原因导致药物性食管炎",
+    "label": "disease_cause"
+  },
+  {
+    "text": "生殖细胞瘤患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "局限性胸膜间皮瘤的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "小儿疳痢常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "Usher综合征有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "干眼该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "老年人脑血栓形成常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "先天性心脏病有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "得了蜂窝肺综合征什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "光气中毒的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肠梨形鞭毛虫病的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "治疗心脏瓣膜病的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "脑膜炎奈瑟菌肺炎患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "液脱的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "患汞中毒要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "风湿性心脏病容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "妊娠合并系统性红斑狼疮是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "腰椎退变性小关节损伤性关节炎期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "为啥会得踝关节扭伤",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿色素失调症怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "谁容易感染蹄铁形肾",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "防范十二指肠平滑肌肉瘤的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肠系膜上动脉综合征几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "患希尔德病吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "噪声病要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "蜘蛛痣容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "真菌性食物中毒治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "肘关节强直与纤维性僵硬的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿后颅窝型脑积水综合征有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "风寒头痛会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "扁平足说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "锥虫病的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "什么原因导致慢惊风",
+    "label": "disease_cause"
+  },
+  {
+    "text": "根尖周病几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何抵御皮下脂肪肉芽肿",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "预防CD30阳性皮肤T细胞淋巴瘤有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "特发性含铁血黄素沉着症患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "铜绿假单胞菌感染的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "骨放线菌病会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "得了经行发热该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "得了意识障碍还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "眼假组织胞质菌病综合征的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "小儿颅面骨畸形综合征需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "缺铁性吞咽困难要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了小儿肠系膜淋巴结结核还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "胃柿石可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "胸膜摩擦音说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "怎样才能不得儿童抽动障碍",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "注射用呋塞米用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "重症院内获得性肺炎的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿特发性尿钙增多症该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "新生儿低血糖症与高血糖症好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "非甲状腺性的病态综合征能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿多发性肾小管功能障碍综合征的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "为什么会腰部的不稳交锁现象",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "痢疾有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "急性单纯疱疹病毒性脑炎可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "迟发性外伤性脑内血肿怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "什么人容易得骨质疏松",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "出现眉毛变白是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "舒筋活血片能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "肺假性淋巴瘤饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "肝性卟啉病的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "糖尿病足饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "为什么会阴道闭锁",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "查距骨后外结节骨折要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "确诊桡神经麻痹需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "实喘的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "心音遥远说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "肛管、直肠、结肠狭窄如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "耳痈会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "检查出血性脑卒中需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "苏格兰脑炎如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "怎样才能不得特发性关节痛综合征",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "怎样才能不得盆腔脓肿",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "围术期伴发的精神障碍的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "室性期前收缩的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "踝扭伤的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "浆膜下肌瘤需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "小儿透析失衡综合征治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "裂沟舌的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "怎么预防横纹肌肉瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿急性胆囊炎的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "萎缩侧索硬化咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "癌症怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "复方春砂颗粒有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "脉络膜转移癌不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "注射用盐酸平阳霉素能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "老年人急性感染后肾炎怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "哪些人容易得肾结核",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "头虱如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "妊娠性急性阑尾炎治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "尿毒症肺炎患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "肠病性肢端皮炎怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "食管其他恶性肿瘤忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "纤维瘤病常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "韦格纳肉芽肿高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "得了隐斜要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了获得性免疫缺陷综合征相关淋巴瘤什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "肥大性脊椎炎怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "老年人急性感染后肾炎几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "肩锁关节脱位忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "外伤性颈内动脉海绵窦瘘需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "香茯益血口服液的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "乳腺发育不良要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "慢性宫颈炎发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "得了颌骨造釉细胞瘤还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "胸腺肽肠溶片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "木薯中毒的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "风湿性二尖瓣狭窄的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "治帕金森病性痴呆的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "特发性脊柱侧凸吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "血尿要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "黄斑囊样水肿高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "如何治好小肠腺瘤",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "慢性病毒性肝炎的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "风湿免疫病如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "青春期发育迟缓该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "推荐出血性膀胱炎患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何才能预防心脏脂肪瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "基质性角膜炎有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "小脑脑桥角脑膜瘤的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "硫普罗宁注射液主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "怎么预防小儿脑性瘫痪",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "不可克制的饮酒冲动说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小儿动脉导管未闭该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "谁容易感染外伤后颈内动脉闭塞",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "汗证的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "得了巨脑回畸形还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "怎么才能不得盐敏感性高血压",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "星形细胞瘤的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "有招风耳的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "寇热要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "什么人容易得小儿硬脊膜外脓肿",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "滑膜炎、痤疮、脓疱病、骨肥厚、骨髓炎综合会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "推荐胫骨应力骨折患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "查丝虫病要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "预防毛石肠梗阻综合征有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "苍耳中毒治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "针对肩-手综合征有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "治外阴蛲虫病的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "露阴癖几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "α-贮存池病恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "咽鼓管异常开放症治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "医治产气杆菌肠炎的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "温抗体型自身免疫性溶血性贫血患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "先天性仰趾外翻足容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "筋骨痛消丸的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "CM1神经节苷脂贮积症好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "滴虫性外阴炎忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "胆管结石与胆管炎能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "踝部骨折会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "暴发性肝衰竭需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "怎么医治阴茎折断",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "股骨髁骨折忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "检查外阴结核需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "血吸虫病与肝胆疾病是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "哪些人容易得游走脾",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "戊型病毒性肝炎禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "单发性毛鞘瘤患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "硫化血红蛋白血症的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "膀胱颈挛缩要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "诊断髓内肿瘤需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "依托泊苷注射液主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "患视网膜静脉周围炎会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "脊椎椎弓峡部裂的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "得了致死性家族性失眠症还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "治谵妄综合征及有关疾病有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "紧张性头痛需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "为什么会粘膜充血",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "低钾血症肾病的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "妊娠合并巨细胞病毒感染的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "运动神经元疾病常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "信息成瘾患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "类固醇5α-还原酶2缺乏综合征会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "防范镰状细胞性肾病的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "虫积怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "老年肺炎有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "色素性口周红斑会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "小儿心力衰竭会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "骨产道异常性难产容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "推荐鱼胆中毒患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "角膜反射迟钝对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "医治遗忘综合征的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "吃头孢克肟干混悬剂能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "有咳声嘶哑的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "哪类人群容易得蝶骨嵴脑膜瘤眼部病变",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "先天性血管萎缩性皮肤异色症几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "滴虫性阴道炎能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "青春型精神分裂症用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "肾周围炎常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "如何抵御小儿肝性脑病",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "毛母质瘤治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "喉气管食管裂高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "会造成心房扑动与心房颤动的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "肾上腺皮质功能异常伴发的精神障碍会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "慢性阻塞性肺疾病恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "小儿维生素B2缺乏病治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "急性播散性脑脊髓炎多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "为什么会绝经年龄过迟",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "针对胆道结石有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "急性淋巴细胞性白血病恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何防止小儿风湿热",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "Ⅳ型肾小管性酸中毒患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "肛门失禁要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "出现中指不明原因痛是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "锁合会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "为什么会脾肾阳虚",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "脑蛛网膜下腔出血恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "慢性劳损性腰背痛怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "骨髓痨性贫血饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "肩袖损伤的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "糖原贮积病Ⅰ型期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿硬脑膜外脓肿的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "药物性耳聋可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "心包切开术后综合征怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "营养代谢疾病伴发的精神障碍有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "诊断急性呼吸窘迫综合征需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "为什么会得不孕不育",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿脑瘫要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "小儿脓窠疮的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "窦室传导的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "感染性心内膜炎有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "外伤性脑积水的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "中毒性弱视有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "眶底骨折治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "空肠弯曲菌肠炎的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何抵御筋痿",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "哪些人容易得新生儿喉喘鸣",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "颈痛胶囊的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "怎么医治黄疸",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "有什么药可以治手外伤",
+    "label": "disease_drug"
+  },
+  {
+    "text": "针对皮肤纤维瘤有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "颈椎椎弓裂是什么原因引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "会造成史-约综合征的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "结肠闭锁禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "糖原贮积病会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "感觉龟头溃疡是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "膜性肾小球肾炎的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "骨旁骨肉瘤是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "治小肠血管瘤的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "白细胞减少症是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "老年人脑出血饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "防范小儿副流感病毒肺炎的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "确诊小儿发作性舞蹈手足徐动症需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "脊疳用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "针对颞间隙感染有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "治牙龈瘘管有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "如何防止前庭大腺癌",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "性欲减退怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "胰腺癌的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "甲下外生骨疣可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "眼眶脑膜瘤怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "怎么预防趾间神经痛",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "碳酸钙片主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小儿无菌性脑膜炎综合征的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "谁容易感染金黄色葡萄球菌性边缘性角膜炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "得了岩骨斜坡脑膜瘤会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "门静脉高压可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "胶质母细胞瘤患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "弥漫性恶性间皮瘤能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "先天性白内障患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "脑水肿的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "茶碱缓释胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "溃疡病急性穿孔患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "球形肺炎怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "产后精神病会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "患小儿小颌畸形综合征吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "脐尿管囊肿的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿播散性血管内凝血可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "哪些人容易得副鼻窦炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "吃己烯雌酚片能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "放线菌病患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "鼻痒要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "大网膜扭转需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "胚胎停育可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "有抗内膜抗体阳性的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "房性心动过速伴房室传导阻滞会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "面部脂肪粒可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "解郁安神颗粒用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "卧床不起可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "保妇康凝胶主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "淋巴细胞脉络丛脑膜炎要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "溃疡性皮肤结核期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "有面颊明显内陷要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "出现趾远端呈球形是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "腹部肿块饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "颅内高压综合征会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "如何才能预防空巢综合症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "复发性无菌性脑膜炎会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "小肠损伤的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "腋臭的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "下背部痛的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "腹绞痛综合征怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "哪类人群容易得克里格勒-纳贾尔综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "脑桥小脑角综合征可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "直肠损伤患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎么预防颅内脂肪瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "包皮龟头炎有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "难辨芽胞杆菌肠炎多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何才能预防慢性外耳道炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "烟草依赖综合症的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肺鼠疫通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "氟牙症的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "腹部肿瘤患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "活血止痛散是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "接骨七厘片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "老来瘦可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "类丹毒的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "先天性十二指肠闭锁的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "化学液体吸入的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "脑膜瘤的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了膝关节创伤性滑膜炎还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "如何才能预防复发性多发性软骨炎伴发的葡萄膜炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "板蓝根滴丸用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "远视眼发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "胸骨骨折有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "Q热怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "黄色肉芽肿性肾盂肾炎要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "注射用亚胺培南西司他丁钠主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "诊断乳腺叶状囊肉瘤需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "性欲亢进治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "重组促卵泡素β注射液有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "大疱性类天疱疮该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿颅脑损伤用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "先天性喉蹼能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "纵隔囊肿及肿瘤有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "副耳对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "利巴韦林胶囊用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "赖特综合征性巩膜炎会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "皮下脂肪瘤如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "痛风通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "确诊皮脂腺异位症需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿炎症性肠病要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "怎样才能不得食管克罗恩病",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "西黄胶囊用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "有什么药可以治卵巢卵黄囊瘤",
+    "label": "disease_drug"
+  },
+  {
+    "text": "粟丘疹治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "家族性红细胞增多症的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "创伤性休克的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "胆囊胆固醇沉着症怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "气喘可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "先天性斜颈通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "血影细胞性青光眼期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "会造成莱姆心脏炎的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "桡骨骨折有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "得了母儿ABO血型不合什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "上清胶囊的用途是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "出现骶骨处持续性疼痛是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "肺寒治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "白细胞减少症和粒细胞缺乏症会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "有什么药可以治变异性哮喘",
+    "label": "disease_drug"
+  },
+  {
+    "text": "黏膜相关样组织淋巴瘤怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "月劳病患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "罗阿丝虫病如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "电击伤所致脊髓病期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "子宫破裂的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "骨肉瘤的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "得了小儿鼻炎还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "上颌窦癌用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "什么人容易得遗传性共济失调",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "小儿无菌性脑膜炎综合征高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "抗利尿激素分泌异常综合征会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "盲肠阿米巴肉芽肿的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何防止遗尿症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "亚临床型克汀病患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "胆道感染患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "为什么会得急性胆囊炎",
+    "label": "disease_cause"
+  },
+  {
+    "text": "楚尔盖分枝杆菌感染的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "坐骨神经盆腔出口狭窄症容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "汗孔周围炎及多发性汗腺脓肿怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "精原细胞瘤忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎样才能不得妊娠高血压综合征眼底病变",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "什么原因导致小儿苯丙酮尿症",
+    "label": "disease_cause"
+  },
+  {
+    "text": "荚膜组织胞浆菌病容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "酸碱灼伤容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "肢萎能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "葡萄糖酸钙含片是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "肩峰骨折怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "自发性食管破裂容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "乳腺结核能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "确诊肠子宫内膜异位需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "脊柱裂不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "什么原因导致白发",
+    "label": "disease_cause"
+  },
+  {
+    "text": "厌氧菌感染的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "尤文氏肉瘤可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "左心房心律能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "患小儿先天性肾盂输尿管连接部梗阻要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "确诊失盐性肾炎需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "感觉乳头湿疹是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "怎么才能不得肩胛上神经卡压症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "为什么会得肺脓肿",
+    "label": "disease_cause"
+  },
+  {
+    "text": "慢性扁桃体炎恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "老年人慢性肾功能衰竭恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "冠状动脉供血不足如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "医治髓性多汗症的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿糖原贮积病Ⅱ型恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何治好膀胱输尿管反流",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "查胸内异物要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿急性横贯性脊髓炎几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "青少年及小儿子宫颈癌发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "小儿获得性免疫缺陷综合征宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "肾移植常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "组织细胞坏死性淋巴结炎是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "热中高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "肱骨头骨折要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "老年人急性左心衰竭会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "α1-抗胰蛋白酶缺乏症可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "小儿原发性肾病综合征会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "特发性心室颤动怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "肱骨上端骨骺分离好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "食管外压和牵拉的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "继发性血小板增多症的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "出现乳头皲裂是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "得了高钠血症还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "功能性下丘脑性闭经可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "乳泣咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "有子宫内膜增生性病变的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "复方珍珠暗疮胶囊是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "治痰厥有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了变性近视的脉络膜萎缩会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "第3腰椎横突过长畸形怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "药疹常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "患枢椎齿状突骨折要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "甲状腺功能亢进伴发的精神障碍几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "上睑下垂怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "脊髓梅毒的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肺痿的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "暴发性肝功能衰竭的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "蛋白丢失性胃肠病的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿维生素D缺乏性手足搐搦症有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "什么人容易得男性尿道癌",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "骨盆骨折不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "盐酸多奈哌齐胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "化瘀固精合剂是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "脑梗塞几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "苦夏饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "为什么会光感性皮肤损害",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "黏液分泌亢进对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "会造成乳溢-闭经综合征的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "治手足癣的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "砷化氢引起的溶血性贫血咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "生脉注射液主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "确诊开放性颅脑损伤需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "躯体性神经病的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "肱骨内上髁炎能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "感觉腮腺肿胀是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "食管穿透性损伤如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "日本血吸虫病的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "中间葡萄膜炎的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "微小病毒感染容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "巨大胎儿要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "库鲁病忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "乳腺脂肪瘤不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "患巴德-吉亚利综合征吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "非阵发性交接区性心动过速用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "患急性脑血管病要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了神经系统的放射性损伤该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "新生儿弥散性血管内凝血治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "涎腺病毒病的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "老年低温症怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "治完全性房室传导阻滞有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "为什么会得嗜碱性粒细胞增多症",
+    "label": "disease_cause"
+  },
+  {
+    "text": "二尖瓣环钙化可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "有什么药可以治皮下脂肪肉芽肿",
+    "label": "disease_drug"
+  },
+  {
+    "text": "节段性透明性血管炎有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "阿尔茨海默病性痴呆该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "会造成小儿溶血性贫血的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "治脉络膜转移癌的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "僵人综合征饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "诊断新生儿持续性肺动脉高压需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "左氧氟沙星片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "左束支中隔支传导阻滞会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "会造成小肠类癌的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "有什么药可以治成人脐疝",
+    "label": "disease_drug"
+  },
+  {
+    "text": "确诊阴道蚂蟥叮吸需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "连翘败毒丸是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "内消瘰疬片有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "塞泽里综合征如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "持续性植物状态的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "防范老年人病毒性肝炎的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "甲状腺结节如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "针对迷路窗破裂有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "翼状胬肉吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "哪些人容易得血色病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "急性视网膜坏死综合征可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "毛舌会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "潜水性内耳损伤会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "脊椎结核通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "什么人容易得海绵状淋巴管瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "诊断老年人缺铁性贫血需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "经行尿感好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "注射用A型肉毒毒素是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了营养缺乏性神经病变还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "烧伤败血症吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "怎么医治小儿慢性良性中性粒细胞减少症",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "什么人容易得持久性色素异常性红斑",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "检查巴瑞特综合征需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "肱骨干骨折常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "黑色棘皮症能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "皮肤神经瘤会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "枯草热如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "紧张可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "会造成膈下脓肿的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "阴道转移性肿瘤忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了蛛网膜下腔出血会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "致密性髂骨炎会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肾性脑病的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "新生儿暂时性脓疱性黑变病用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "治疗新生儿化脓性脑膜炎的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "间歇依赖型尖端扭转型室性心动过速的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "急性扁桃体炎几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "病理性偷窃要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小儿肥厚型心肌病怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了咬肌间隙感染会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "会造成安卡性肾炎的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "Machado-Joseph病通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "得了神经胶质瘤要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "外阴瘙痒患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿肾结核的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "治非特异性尿道炎的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "谵妄的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "推荐委内瑞拉马脑炎患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何防止水臌",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "甲状腺功能亢进症的肾损害可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "怎样才能不得冬眠瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "患椎管内脊膜瘤吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "得了特发性含铁血黄素沉着症还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "赖特综合征性巩膜炎会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "外伤性脂肪坏死用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "生长期脱发治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "食管类癌的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "治肺燥的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "为什么会局部可摸到肌腹...",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "检查先天性桡骨缺如需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "原发性乳腺恶性淋巴瘤可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "角膜病几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "医治儿童口吃的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "出现下肢动作沉重，...是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "诊断小儿假性粒细胞减少症需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "髂骨角增大可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "眼底血管样条纹的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "溃疡性结肠炎性关节炎治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "HIV相关呼吸道感染饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "鼓胀的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "产前征兆可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "感觉阑尾脓肿是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "盐酸索他洛尔片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "颞下间隙感染期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "花粉过敏性哮喘怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "什么原因导致脊柱畸形",
+    "label": "disease_cause"
+  },
+  {
+    "text": "确诊腹直肌自发性破裂需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "输卵管阻塞能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "双氯芬酸钠肠溶片是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "乙型病毒性肝炎能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "患老年人急性肾功能衰竭吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "秋燥要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "棘突滑囊炎的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "飞蚊症的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "肝肺综合征是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "森林脑炎怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "间充质软骨肉瘤要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "怎么才能不得特发性震颤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "新生儿水肿的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "硫酸沙丁胺醇雾化吸入溶液是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "消癌平片用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "外阴银屑病如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "感觉逆向型房室折返...是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "癔球症的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿髓母细胞瘤的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "治排卵期出血有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "治糖原贮积病Ⅴ型的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "什么原因导致大骨节病",
+    "label": "disease_cause"
+  },
+  {
+    "text": "得了严重急性呼吸综合征要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "韦尼克脑病咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "原发性纵隔肿瘤怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "老视多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "须部假毛囊炎要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "如何抵御维生素D缺乏性手足抽搐症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肝热病该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "口干渴难忍要去看什么科",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "怎样才能不得维生素D中毒",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "乳房丝虫病患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿龋病高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "脾囊肿恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "纤维化综合征要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何治好狼疮性肾炎",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿发育性角回综合征可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "如何抵御瘰疬性苔藓",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "老年人帕金森病会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "棘突骨折忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "什么人容易得气性坏疽病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "胃肠道癌会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "倍他米松乳膏能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小儿郎格罕细胞性组织细胞增生症禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "会造成小儿肠套叠的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "患进行性肢端黑变病吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "患充血性心力衰竭吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "有什么药可以治倒经",
+    "label": "disease_drug"
+  },
+  {
+    "text": "检查先天性鼻部皮样囊肿及瘘管需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "涎石病的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "慢性舌扁桃体炎可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "患斑疹伤寒立克次体肺炎会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "妊娠合并心室间隔缺损的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肾上腺皮质功能减退性心脏病宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "会造成汽油中毒的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "谁容易感染恐惧症",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "残胃癌要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "哪些人容易得新生儿获得性免疫缺陷综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "塞替派注射液用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "有体循环淤血要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "皮肤瘙痒症该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "动脉阻塞或狭窄视网膜病变高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "得了外源性变应性肺泡炎该怎么吃",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "脊膜瘤怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "有围产期心肌病变要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小儿类白血病反应的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "确诊Shy-Drager综合征需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "色汗症该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿巨脑畸形综合征治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "妊娠合并急性肾盂肾炎的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "吃氟尿嘧啶乳膏能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "筋瘤禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "雷诺综合征容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "为什么会弥漫性下腰痛",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "患老年人假膜性小肠结肠炎要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "外耳道炎可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "前列腺炎的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "瓜藤缠几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "月劳病的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了小儿维生素B2缺乏病要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "诊断肾小球肾炎需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "胆管炎该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "流行性腮腺炎需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "吃益肾养元颗粒能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "遗传性凝血因子Ⅹ缺乏期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "急性胰腺炎高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "确诊黑布拉痒疹需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "胚胎遗留性囊肿的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "孟氏骨折治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "白细胞减少症能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "喉癌忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎么才能不得小儿心内膜弹力纤维增生症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "查周围神经炎要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿期前收缩宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "外阴鳞状上皮疣状增生说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "面神经炎会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "出现真皮侵袭性生长是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "补金片是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "锌缺乏病恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "桡骨茎突部狭窄性腱鞘炎的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "婴儿指趾纤维瘤病的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "脐膨出有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "腹膜炎有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "导致先天性小耳畸形的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "为啥会得子宫息肉",
+    "label": "disease_cause"
+  },
+  {
+    "text": "尾部中线有细小...可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "克山病常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "乳房肉瘤需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "阻塞性黄疸说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "得了鼾症要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "肺螨病如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "寰椎骨折脱位有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "哪类人群容易得老年人免疫性血小板减少性紫癜",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "转移性胸膜肿瘤治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "怎么医治匐行性脉络膜炎",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "检查胆管结石需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "嗜麦芽黄单胞菌肺炎发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肝细胞坏死可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "肾错构瘤会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "慢性鼻咽炎需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "克罗伊茨费尔特-雅各布病如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "胃石症常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "小儿烟雾病不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "稳定型心绞痛会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "导致代谢性酸中毒的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "肝素钙注射液的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "预防小儿肾性尿崩症有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "腰椎骨折的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "诊断获得性视网膜大动脉瘤需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "为什么会肝内管梗阻",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "婴幼儿外阴阴道炎饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "制药业引起的皮肤病治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "诊断继发性纵隔感染需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "结核性干性胸膜炎几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "高血压性心脏病饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "羊水栓塞可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "怎么医治脊柱裂",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "神经白塞病有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "主动脉口狭窄治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "先天性肠闭锁可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "骨巨细胞瘤的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "痰浊眩晕的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "胫骨后唇骨折期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "盐酸奥布卡因凝胶用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "疱疹性咽颊炎治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "急性卡他性结膜炎的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "行走后小腿肌肉痉挛对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "脑外伤伴发的精神障碍容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "先天性高弓足怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "尼曼-皮克病患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "微小病毒感染能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "尿潴留的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "巨乳头性结膜炎的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "喉返神经损伤要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "妊娠合并巨幼红细胞性贫血能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "肾动静脉瘘的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "卵巢纤维瘤病的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "生殖器疱疹可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "得了睡眠型癫痫还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "妊娠期合并急性胆囊炎禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "神经系统结节病需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "得了食积胃病还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "什么人容易得虚喘",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "面部肌肉痉挛可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "如何才能预防下腔静脉后输尿管",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "癫痫发作与癫痫综合征饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "黏多糖贮积症Ⅷ型的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "甲下外生骨疣的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "放射性脊髓病饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "治疗过敏性阴道炎的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "确诊外阴神经性皮炎需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "乙脑伴发的精神障碍吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "鳃裂瘘管容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "吃十一味参芪胶囊能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "复方肝水解物片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小儿牛皮癣该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "烧伤的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "子宫内膜薄可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "哪类人群容易得眼眶蜂窝织炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "对苯二胺皮炎可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "肺疝饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "恋物癖可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "妊娠合并甲状旁腺功能亢进饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "制药业引起的皮肤病是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "其他类精神活性物质依赖常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "叶酸缺乏所致贫血怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "亚临床甲状腺功能减退症用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "为啥会得反射性交感神经营养不良综合征",
+    "label": "disease_cause"
+  },
+  {
+    "text": "长Q-T间期综合征会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "乳腺结节的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "外阴神经鞘瘤怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "脊柱骨折可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "风热疮的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "五软的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "导致眼部神经纤维瘤病的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "食管外压和牵拉会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "基底核钙化症好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "哪类人群容易得化脓性腱鞘炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "高胰岛素血症不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "患肺部良性肿瘤要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "盐酸左旋咪唑丸能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "确诊继发于严重肝疾患的棘红细胞增多症需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "血管运动性鼻炎高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "吃顽癣净能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "慢性肾炎宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "人工关节置换术后关节感染几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "宫颈妊娠的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "推荐小儿肺不张患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿糖尿病的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "女性体毛多可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "检查颈椎骨折伴脱位的损伤需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "哪些人容易得皮下T细胞淋巴瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "有多尿要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "包皮炎需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "会造成皮肤弓形体病的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "触诊无肺动脉关闭感可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "推荐小儿维生素A缺乏病患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "阿米卡星洗剂用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "牛痘可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "翼状胬肉的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "髌骨软化症可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "遗传性压力易感性周围神经病的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "什么人容易得皮肤白血病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "香菇多糖片主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "为啥会得异性装扮癖",
+    "label": "disease_cause"
+  },
+  {
+    "text": "谁容易感染一度房室传导阻滞",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "老年收缩期高血压需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "肱骨外上髁炎怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了中性粒细胞增多症会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "玻璃体出血几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "急性肾小管坏死饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "原发性急性闭角型青光眼的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "哪些人容易得急性会厌炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "血清抗精子抗体阳性之不孕症需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "蛲虫病的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "老年男性乳房无...说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "巨幼细胞性贫血会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "小儿肝素-血小板减少-血栓形成综合征的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了乳头炎和乳晕炎还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "视网膜炎的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "单克隆丙种球蛋白病伴周围神经病饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "眼外肌病及弱视饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "有拒食要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "大疱性鼓膜炎的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "食管蹼和食管环怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "胆石清片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "针对失用症有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "哪些人容易得原位癌",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "急性横贯性脊髓炎饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "回盲瓣综合征的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "为啥会得外阴疣状黄瘤",
+    "label": "disease_cause"
+  },
+  {
+    "text": "推荐鼻咽血管纤维瘤患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "急性附睾炎患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "烧伤休克的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "奶癣有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "侵蚀性葡萄胎禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "冷凝集素综合征恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了膀胱憩室什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "如何治好硬纤维瘤",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "先天性直肠与周围脏器瘘如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "包皮过长的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿内脏幼虫移行症的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "特发性迟发性免疫球蛋白缺乏症期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何才能预防诺卡菌病",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "宫颈癌前病变需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了皮肤白斑什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎么才能不得磷脂酰胆碱-胆固醇酰基转移酶缺乏",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "洛博芽生菌病禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "治阴道转移性肿瘤有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "出现扁桃体上有白点是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "患非器质性冷阴要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "罗汉果止咳糖浆的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "什么人容易得窦性期前收缩",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "石膏综合征需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "小儿霍奇金病期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "什么原因导致女性的青春期延迟",
+    "label": "disease_cause"
+  },
+  {
+    "text": "异物伤要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "镍皮炎的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "脾功能亢进症的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "裂头蚴病吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "胸腰段及腰椎前凸消失对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "风痹怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "检查癫痫性精神障碍需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "外阴疖病如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "新生儿脓疱病会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "外科皮脂腺囊肿能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "肺大疱几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "抽动症的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "高泌乳素血症是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何防止遗传性球形红细胞增多症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "恶性黑色素瘤的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "患化学性支气管炎要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "过敏性荨麻疹好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "物理性变应性的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "翼状胬肉的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "医治银屑病关节炎性巩膜炎的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "拇指再造是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "老年挛缩的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "脆弱性骨硬化能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "如何抵御黄斑前膜",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肺地丝菌病宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "胆石性肠梗阻的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "针对妊娠合并慢性肾上腺皮质功能减退有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "颞下颌关节病有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "急性腹泻可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "风湿性血管炎治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "核黄素缺乏病要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "脐带过短或相对过短可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "H7N9型禽流感用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "放射性皮炎能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "显微型多血管炎需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "怎么医治急性单纯性咽炎",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了新生儿湿疹还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "小儿糖尿病的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "复发性多软骨炎性巩膜炎有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "寒饮咳嗽的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "法可林滴眼液主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "托西酸舒他西林胶囊用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "三七胶囊用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "如何抵御恶性葡萄胎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "不稳定型心绞痛的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "出现阴道粘连是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "房室交接区性期前收缩不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "湿热病治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "继发性单克隆免疫球蛋白病几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "嗜碱性粒细胞增多症不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "哪些人容易得眼球震颤阻滞综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "里尔黑变病怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "小儿骶尾部畸胎瘤该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "什么人容易得腺病毒性肺炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "皮肤纤毛囊肿会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "预防雷凡斯坦综合征有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "闭锁综合征可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "性高潮障碍会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "儿童孤独症如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "主动脉瓣膜部狭窄通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "如何防止人格障碍",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "血栓性血小板减少性紫癜的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "骨膜炎会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "早秃的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "慢性细菌性痢疾通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "泪腺多形性腺癌的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "间质性膀胱炎可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "肝热病的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "为什么会得男性青春期发育延迟",
+    "label": "disease_cause"
+  },
+  {
+    "text": "神经源性膀胱的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "获得性维生素K依赖性凝血因子异常能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何抵御急性间质性肺炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "膀胱气痛要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "肝脏局灶性结节性增生是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "高血压性脑出血的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "升血调元汤是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "右旋糖酐20葡萄糖注射液的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了急进性肾小球肾炎还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "有心房内形成混合血要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "大网膜扭转治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "种痘并发症几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "哪些人容易得老年人运动神经元病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "骨软骨瘤不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "恶性葡萄胎如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "结节性多动脉炎怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "怎么才能不得黄色瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肺癌骨转移治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "浅表性胃炎通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "肾血管畸形与压迫会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "诊断小儿药物性皮炎需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "可拉明中毒的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "背脊痛可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "结核性干性胸膜炎的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "益母草颗粒有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了冬季瘙痒症会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "老年性黄斑变性的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "针对运动员胸背与腰背痛有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "先天性纯红细胞再生障碍性贫血的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "大量羊水吸入要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "胎热怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "毛囊漏斗肿瘤会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "原发性痛经的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "导致急性胃扩张的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "先天性冠状动脉瘘期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何才能预防小儿湿疹",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "喉疮咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "食管息肉的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "男性乳腺癌要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "妊娠合并甲状腺功能减退可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "治细菌性肠炎有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "眼内转移性肿瘤的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "弱精治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "荚膜组织胞浆菌病需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "奥美拉唑镁肠溶片用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "纵隔囊肿及肿瘤的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "奥利司他胶囊能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "为什么会得妊娠合并肠梗阻",
+    "label": "disease_cause"
+  },
+  {
+    "text": "哪些人容易得成人硬肿症",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "阴虚怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "老年人脑出血治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "血脂异常要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "恒定性外斜视忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "拟除虫菊类农药中毒期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "原发性腮腺淋巴瘤该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了婴儿纤维错构瘤什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿情感交叉擦腿综合征的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "吃吲哚美辛肠溶片能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "为什么会炎性外痔",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "针对肺大泡有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "血灌瞳神禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "晕厥患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "神经官能症状对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "胸痹是什么原因引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "舌癌的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肛管、直肠、结肠狭窄不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "视网膜血管炎的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "小儿赖特综合征的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "棘突压痛忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "治疗药物性耳聋的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "颈肋畸形患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "谁容易感染戈登综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "出现脾气变坏是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "卵巢成熟畸胎瘤不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "硬脑膜外脓肿容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "为啥会得乳腺囊性增生症",
+    "label": "disease_cause"
+  },
+  {
+    "text": "硫糖铝咀嚼片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "预防脊髓刃器伤有什么方法",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "如何抵御新生儿衣原体感染",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "子宫收缩过强会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "胸内肾的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何防止化脓性耳廓软骨膜炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "延髓性麻痹的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "得了Ⅳ型肾小管性酸中毒要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "针对上气道梗阻有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "梅毒性心血管病的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "什么人容易得多瓣膜病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "进行性脂肪营养不良的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "十二指肠胃反流及胆汁反流性胃炎不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "吃阿仑膦酸钠片能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "耳鸣会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "黄褐斑怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "为什么会得裂谷热",
+    "label": "disease_cause"
+  },
+  {
+    "text": "血小板减少性紫癜宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "鬼臼毒素酊是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "患肘关节结核要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿脑水肿与颅内高压综合征的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿丙型病毒性肝炎的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "食管囊肿宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "反流性喉炎需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "谁容易感染妊娠合并肾病综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "先天性胫骨缺如患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "肾动脉闭塞怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肺地丝菌病怎么治疗",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "Austin型幼儿脑硫脂病期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "面部粟粒性狼疮如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "脱囊的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿颅内肿瘤的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "哪类人群容易得鼠疫耶尔森菌肺炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "农药中毒所致的精神障碍是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "脑膜炎如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿豹皮综合征会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "得了急性虹膜睫状体炎还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "颈椎骨折伴脱位的损伤是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "肌张力不全型脑瘫如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "针对鼻腔囊肿有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "得了慢性肠炎还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "肱骨内上髁骨折宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "查奈瑟卡他球菌肺炎要做哪些化验",
+    "label": "disease_check"
+  },
+  {
+    "text": "羊膜腔感染综合征有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "小儿先天性侏儒痴呆综合征的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "特发性癫痫综合征有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "为啥会得非洲锥虫病",
+    "label": "disease_cause"
+  },
+  {
+    "text": "发作性睡病的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "脊髓前中央动脉缺血症候群患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了萎缩性鼻炎还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "检查小儿不对称身材-矮小-性发育异常综合征需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "精索静脉曲张的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "腰部的不稳交锁现象可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "卵巢囊肿宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "运动神经元疾病如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "痧子发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "为什么会眼嘴的细小皱纹",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "电击伤所致脊髓病怎么避免",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "有股骨近侧端变宽的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "桂附理中丸是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "为啥会得附件炎",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小肠纤维瘤饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "玻璃体疝怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "老年人假膜性小肠结肠炎能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "出现食管闭锁是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "患颅内静脉窦血栓形成会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "如何防止持续性枕后位难产",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿军团病的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "寒痹怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "兰伯特-伊顿综合征的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "胸内异物怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "呼吸系统疾病伴发的精神障碍该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "堪萨斯分枝杆菌感染该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "针对小儿肠套叠有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "消朦胶囊用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "重症联合免疫缺陷容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "小儿先天性主动脉瓣狭窄是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿喜食片用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "盐酸哌甲酯片主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "原发性阿米巴脑膜脑炎好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "头皮不规则裂口对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "急性阿米巴痢疾有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "患虹膜角膜内皮综合征吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "维C银翘胶囊用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "出现偏瘫是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小腿动脉损伤如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "皮肤白斑有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "成人型女性乳房肥大症有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "驱白巴布期片是治什么的",
+    "label": "drug_disease"
+  },
+  {
+    "text": "慢性腹泻需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "红斑狼疮期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "脑炎后遗症患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "肺咳禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "无名指半月甲呈粉红色可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "强迫型人格障碍治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "原发性肝癌可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "阴道肿瘤几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "腘动脉瘤怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "老年痴呆高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "瑞氏综合症的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "内脏血吸虫炎患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "集聚肠杆菌感染用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "焦虑症恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "慢性肺炎可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "什么人容易得溢饮",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "结核性巩膜炎的预防措施",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "怎么医治玻璃体寄生虫病",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "如何抵御先天性冠状动脉瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "下颈椎不稳症饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "接骨续筋片用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "鞣酸加压素注射液用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小脑萎缩要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "先天性腹壁肌肉发育不良的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "念珠菌性包皮龟头炎-测试的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "脱阳的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "玻璃体液化的检查项目有什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "先天性食管憩室需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "如何才能预防外阴大汗腺瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "骨髓病性贫血几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "小儿右肺中叶综合征可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "如何治好肩胛骨体部骨折",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "多发性斑状色素沉着症的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "先天性副肌强直症需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "如何才能预防遗传性凝血因子Ⅴ缺乏症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "高血压性心脏病治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "胃黏膜脱垂怎么检测出来",
+    "label": "disease_check"
+  },
+  {
+    "text": "肌注硬结感染该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "颅内肿瘤伴发的精神障碍有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "得了第五日综合征还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "为什么会得小儿抗利尿激素分泌异常综合征",
+    "label": "disease_cause"
+  },
+  {
+    "text": "面部脓皮病能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "为什么会膝内翻",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "母乳性腹泻期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "输卵管结核的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "治食管贲门黏膜撕裂综合征有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "小儿咽喉炎饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "什么人容易得血清性荨麻疹",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "鼻甲肥大可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "会造成小儿抽动症的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "外阴早期浸润性鳞癌要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "八宝惊风散有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "康诺尔立克次体斑疹热该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "新生儿出血症常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "食管病有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "左前分支传导阻滞是什么原因引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "得了外伤性脑脓肿还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "会造成外阴象皮肿的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "防范小儿原发性免疫缺陷病的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "大山楂丸主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "如何防止小脑扁桃体疝",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "溃疡性结肠炎性关节炎的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "急性上呼吸道感染如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "代谢性白内障治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "为什么会得侵袭性婴儿纤维瘤病",
+    "label": "disease_cause"
+  },
+  {
+    "text": "复方乌鳢口服液用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "食管穿透性损伤多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了婴儿骨皮质增生症什么东西不能吃",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎么预防小儿流行性喘憋性肺炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "老年人真性红细胞增多症可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "全面性发作需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "癌症期间忌哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "血尿会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "特发性急性小管间质性肾炎怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "推荐指疔患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "为啥会得剥脱性皮炎型药疹",
+    "label": "disease_cause"
+  },
+  {
+    "text": "氯膦酸二钠胶囊的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "感觉挤压伤是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "输卵管畸形需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "什么原因导致男科外伤",
+    "label": "disease_cause"
+  },
+  {
+    "text": "骨外软骨肉瘤要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "获得性循环抗凝物质增多症容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "血瘀体质患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "开放性气胸可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "患大脑镰旁脑膜瘤会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "三房心会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "佩吉特病样网状细胞增生症高危人群有哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "第一掌骨基底部骨折脱位容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "阴道斜隔的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "什么原因导致小儿慢性良性中性粒细胞减少症",
+    "label": "disease_cause"
+  },
+  {
+    "text": "乳腺纤维肉瘤如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "肝损伤如何医治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "子宫切除术后会阴疝该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "胸壁软组织畸形能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "瘀证患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "检查血管免疫母细胞性淋巴结病需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿盘肠气痛可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "Q热需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "为什么会得抽动障碍",
+    "label": "disease_cause"
+  },
+  {
+    "text": "检查晕痣需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "挤压综合征的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "患短腰畸形吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "布洛芬凝胶用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "医治鼻腔癌的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了家族性黏液血管纤维瘤会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "磷酸奥司他韦颗粒用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "新生儿Rh血型不合溶血病患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "输卵管结扎术后并发症的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "暴发性肝衰竭的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "谁容易感染低血糖综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "哪类人群容易得婴儿痤疮",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "裂纹舌该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "麻黄碱中毒治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "治新生儿出血性大肠杆菌肠炎有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "颈部脊髓损伤有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "I型糖尿病吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "诊断脑性瘫痪需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "患小儿硬皮病会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "谁容易感染血压病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "女子梦交容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "先天性肠旋转异常会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "尘螨过敏用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "多灶性运动神经病的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "老年人结节病通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "复合型酸碱失衡用什么药治疗",
+    "label": "disease_drug"
+  },
+  {
+    "text": "合成树脂皮炎的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "小柴胡颗粒主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "哪些人容易得中枢神经兴奋药中毒",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "创伤窒息综合征有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "怎么才能不得中毒性弱视",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "投掷骨折好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "联合免疫缺陷病患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "高脂蛋白血症Ⅴ型需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "患反应性穿孔性胶原病会有哪些不适",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "男假两性畸形禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "血管周细胞瘤的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "针对化学烧伤有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "肱骨远端全骺分离如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "流涎对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "患心性猝死综合征要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿低心排出量综合征饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "原发性膀胱输尿管返流的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "咽喉痛要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "小儿斜视的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "阿昔洛韦分散片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "肘内翻畸形通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "老年人肺结核病能治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "骨膜软骨瘤会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "诊断房室折返性心动过速需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "导致分裂情感性障碍的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "Friedreich共济失调症的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "盐酸多塞平乳膏主治什么疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "小儿出血性疾病的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "肋骨骨髓炎怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "导致卵巢囊肿的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何抵御藏毛窦和藏毛囊肿",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "食管痹期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "得了食管异位组织还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "谁容易感染肾动脉血栓形成和栓塞",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "老年人肺脓肿需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "有性腺发育不良要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "阴囊坏疽的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "先天性青光眼有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "结肠平滑肌瘤恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "口腔癌皮肤转移怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "眉弓凹陷对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "如何抵御黄色瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "谁容易感染地霉菌病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "乳核散结胶囊的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "金疮会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "僵鉧的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "哪些人容易得头皮血肿",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "环状红斑的主要症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "如何才能预防急性胆囊炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "如何治好急性海绵窦栓塞性静脉炎",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "肺燥该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "疣状表皮发育不良需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "长骨造釉细胞瘤发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "多发性神经炎饮食注意什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "如何才能预防桡骨远端骨骺分离",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿高血压怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "继发性粘连性蛛网膜炎常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "得了鼻肿瘤还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "眶底骨折怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "吸入性损伤的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "五脏痹的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "外阴黏膜白斑需要服用什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "膝关节结核可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "女性假两性畸形的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "皮肤弓形体病患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "蝎螫伤有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "烧伤休克的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "肠白塞病要检查哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "高血压眼病吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "功能性下丘脑性闭经的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "线粒体病有什么症候",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "老年人脑血栓形成不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "臭汗症治好的希望大吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "小儿特发性血小板减少性紫癜的食谱有哪些",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "治疗婴儿肢端脓皮病的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "指甲可见横沟纺说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "有尿外渗要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "如何防止肺胀",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "急性腮腺炎性睾丸炎的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何抵御先天性鼻咽部狭窄及闭锁",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "外阴疣状黄瘤会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "泄殖腔外翻需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "淋球菌性结膜炎不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "老年人院内获得性肺炎常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "硬化萎缩苔藓治愈的概率有多大",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "哪些人容易得老年急性白血病",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "治面肌抽搐有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "暴发性肝功能衰竭的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "肿瘤的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "治疗外阴表皮样囊肿的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "静脉曲张要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "产后三急需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "治双眼上斜肌麻痹的药有哪些",
+    "label": "disease_drug"
+  },
+  {
+    "text": "抽搐与惊厥该怎么办",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "轮状病毒性肠炎容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "十二指肠静脉曲张忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "片吸虫病的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "防范蛋白质-能量营养不良的措施有哪些",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "前庭神经炎患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "水渍疮的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "脑干肿瘤不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "舟骨骨折的易感人群是哪些",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "谁容易感染小儿神经母细胞瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "肾结石会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "得了卵巢功能异常综合征还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "枢椎齿突骨折的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "结肠闭锁的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "盐酸多西环素胶囊用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "吃阿托品异丙嗪注射液能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "消癌平口服液有什么用",
+    "label": "drug_disease"
+  },
+  {
+    "text": "如何防止男性青春期乳房发育",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "醋酸氢化可的松注射液用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "鼠疫该用哪种药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "速效救心丸用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "铝骨病会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "鼻源性头痛的饮食建议",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "什么人容易得休克型肺炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "脊髓缺血怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿动脉肝脏发育异常综合征恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "得了H7n7会怎样",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "骨神经纤维瘤宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "诊断异常γ-球蛋白血症需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "病毒性肺炎的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "怎么医治小儿动脉瘤样骨囊肿",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "原发性皮肤免疫细胞瘤是如何引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "会造成绿脓假单胞菌属感染的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "颞下颌关节脱位常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "急性粒细胞缺乏的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "腹痛伴血尿说明得了什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "胃黏膜脱垂几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "什么人容易得脑囊肿",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "骨膜性软骨肉瘤忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "马洛替酯片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了血管性痴呆还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "确诊尸厥需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "花斑癣有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "鼻腔不能关闭引...对应什么疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "吃柏栀祛湿洗液能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "如何才能预防六瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "姿态性腰腿痛禁止吃哪些食物",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "棘突滑囊炎多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "肾病综合征几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "治疗小儿共济失调毛细血管扩张综合征的常用药物",
+    "label": "disease_drug"
+  },
+  {
+    "text": "环甲肌失去收缩...可能是哪种疾病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "会造成垂体危象与垂体卒中的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "原发性高血压能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "北芪片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了血友病要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "新生儿消化道重复症宜吃什么食物",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "会造成三尖瓣闭锁不全的原因有哪些",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何治好范科尼综合征",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "眼睑疖肿和脓肿会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "β受体亢进症恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "导致跟骨骨骺骨软骨病的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "皮肤T细胞淋巴样增生可以医好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "海洛因肾脏病可以治吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "胃出血-测试几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "泌尿系结石的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "安替可胶囊的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "结缔组织性肠炎会有什么表现",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "感觉化学性皮肤灼伤是什么原因",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "哪些人容易得痤疮",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "什么人容易得小儿血小板释放功能缺陷性疾患",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "珍香胶囊的用途是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "椎管内脊膜瘤患者不宜吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿颅内肿瘤的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "可拉明中毒患者适合吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "特发性血小板减少性紫癜有哪些并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "维生素B1缺乏症的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "乳腺结核怎么会发生",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿毛细支气管炎会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "如何防止洁癖",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "小儿肺不张的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "手部肌腱损伤会同时出现什么病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "脊髓缺血要治多久",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "弥漫性恶性间皮瘤有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "有什么药可以治不完全性肠梗阻",
+    "label": "disease_drug"
+  },
+  {
+    "text": "得了家族性渗出性玻璃体视网膜病变要多少时间恢复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何治好匐行性脉络膜炎",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "皮肤脑膜瘤咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "陶瓷样胆囊怎么用药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "晶体异位和脱位的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "导致急性粒细胞缺乏的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "克雷氏骨折的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "梅勒尼坏疽治愈率多少",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "结核性心包炎需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "妊娠合并慢性肾上腺皮质功能减退需要做什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "有断续的肌收缩要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "血管损伤的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "得了肛门瘙痒症还可以治好吗",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "继发性甲状旁腺功能亢进症需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "弥漫性特发性骨肥厚有哪些症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "不完全性肠梗阻会并发哪些疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "检查风热感冒需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "先天性动静脉瘘可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "治肺-胸膜阿米巴病有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "为什么会得急性脓胸",
+    "label": "disease_cause"
+  },
+  {
+    "text": "乳头内陷容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "怎样才能不得慢性化脓性骨髓炎",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肺结核有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "甲醛中毒可以吃什么药",
+    "label": "disease_drug"
+  },
+  {
+    "text": "气臌恢复需要几年",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "诊断多肌腱末端病需要什么检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "盲袢综合征的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "急性闭角性青光眼期间吃什么好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "五硬发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "九味熄风颗粒用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "血尿的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "哪类人群容易得神经胶质瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "盲袢综合征如何检查",
+    "label": "disease_check"
+  },
+  {
+    "text": "恐缩症能吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "积乳囊肿有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "推荐强迫症患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "确诊肝胃不和需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "盐酸沙格雷酯片用来治什么病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "癫痫宁片的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "有异常粗大的舞蹈样动作的症状是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "有什么药可以治肱骨外科颈骨折",
+    "label": "disease_drug"
+  },
+  {
+    "text": "矢状窦旁脑膜瘤不能吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "苯酰甲硝唑胶囊用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "前胸压迫性疼痛可能是什么问题",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "什么人容易得包皮水肿",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "迷路震荡几率能治好",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "医治组织细胞坏死性淋巴结炎的方式",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "全植物神经功能不全好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "家族性高胆固醇血症的疗法有哪些",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "阴沟肠杆菌感染的病因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "什么原因导致妊娠合并消化性溃疡",
+    "label": "disease_cause"
+  },
+  {
+    "text": "急性应激反应会出现什么症状",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "原发性鼻腔淋巴瘤多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "头皮损伤发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "有面肌抽搐要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "小儿扁脸关节脱位足异常综合征咋治",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "出现酒精性震颤是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "血虚头痛怎么处理",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "暴痢有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "患腕舟骨骨折吃什么对身体好",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "怎样才能不得喉部创伤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "肌强直性肌病忌口什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "得了匐行性角膜溃疡还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "哪些人容易得侵袭性大肠埃希氏菌肠炎",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "头孢氨苄甲氧苄啶片用于哪些疾病",
+    "label": "drug_disease"
+  },
+  {
+    "text": "如何防止先天自愈性朗格汉斯组织细胞增生症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "宫颈腺癌要多久才能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "患小儿溶血性贫血要避免吃什么",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "小儿爱德华兹综合征几天能好",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "口服葡萄糖的适应症是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "导致心房颤动的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "巨人症常伴随什么疾病",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "刺五加片的用途是什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "出现伤口形成一个搏...是什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "老年性心瓣膜病的临床表现是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "哪类人群容易得小儿脉络丛乳头状瘤",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "外阴中肾管囊肿是什么原因引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "有眼球内斜要注意什么病",
+    "label": "symptom_disease"
+  },
+  {
+    "text": "良性葡萄胎的饮食禁忌",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "怎么预防中性白(粒)细胞减少症",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "得了掌指关节脱位还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "肌疝发病时有什么表征",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "得了老年休克还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "反流性食管炎的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "哪类人群容易得小儿雄激素不敏感综合征",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "治老年人真性红细胞增多症有什么方法",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "检查获得性免疫缺陷综合征视网膜病变需要做哪些项目",
+    "label": "disease_check"
+  },
+  {
+    "text": "吃肾炎舒颗粒能治什么",
+    "label": "drug_disease"
+  },
+  {
+    "text": "妊娠痒疹的症状是什么",
+    "label": "disease_symptom"
+  },
+  {
+    "text": "老年人单纯疱疹病毒性脑炎的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "如何才能预防遗传性多发性骨软骨瘤",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "什么人容易得高度近视",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "胎儿生长受限需要多少天治愈",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何防止肾淀粉样变性",
+    "label": "disease_prevent"
+  },
+  {
+    "text": "鼻病容易发生在哪类人身上",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "霰粒肿的成因是什么",
+    "label": "disease_cause"
+  },
+  {
+    "text": "小儿肾性糖尿好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "痛风性心肌病多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "前庭功能紊乱的治疗周期是多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "如何治好恶寒发热",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "遗传性对称性色素异常症有多大可能康复",
+    "label": "disease_cureprob"
+  },
+  {
+    "text": "咽麻痹的病程多长",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "针对痉挛性斜颈有什么药品",
+    "label": "disease_drug"
+  },
+  {
+    "text": "导致小儿成人型慢性粒细胞白血病的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "食管乳头状瘤会引发什么并发症",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "如何治好呼吸道合胞病毒肺炎",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "单纯疱疹病毒性角膜炎的并发症是什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "肺泡-毛细血管阻滞综合征的治疗方案是什么",
+    "label": "disease_cureway"
+  },
+  {
+    "text": "包皮炎好发于什么人群",
+    "label": "disease_easyget"
+  },
+  {
+    "text": "导致c胰岛功能性β细胞瘤的原因",
+    "label": "disease_cause"
+  },
+  {
+    "text": "脉络膜转移癌是什么原因引起的",
+    "label": "disease_cause"
+  },
+  {
+    "text": "高镁血症通过什么检测确诊",
+    "label": "disease_check"
+  },
+  {
+    "text": "风湿性疾病饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "推荐迷路炎患者吃什么",
+    "label": "disease_do_food"
+  },
+  {
+    "text": "小儿阿托品类中毒饮食禁忌有哪些",
+    "label": "disease_not_food"
+  },
+  {
+    "text": "牛黄解毒片能治啥",
+    "label": "drug_disease"
+  },
+  {
+    "text": "得了喉水肿还会并发什么",
+    "label": "disease_acompany"
+  },
+  {
+    "text": "确诊牙斑需要做什么",
+    "label": "disease_check"
+  },
+  {
+    "text": "巨细胞病毒性肺炎多长时间能康复",
+    "label": "disease_lasttime"
+  },
+  {
+    "text": "经前期综合征患者适合吃什么",
+    "label": "disease_do_food"
+  }
+]

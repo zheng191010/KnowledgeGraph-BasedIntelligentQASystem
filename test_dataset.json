@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "question": "血糖老是高该怎么控制",
+    "entity": "糖尿病",
+    "entity_type": null,
+    "expected_type": "disease_cureway",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 2,
+    "question": "身体“福态”是哪些疾病的症状？",
+    "entity": "身体“福态”",
+    "entity_type": "symptom",
+    "expected_type": "symptom_disease",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 3,
+    "question": "颈动脉体瘤要几年才能痊愈？",
+    "entity": "颈动脉体瘤",
+    "entity_type": "disease",
+    "expected_type": "disease_lasttime",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 4,
+    "question": "先天性动脉导管未闭的治疗周期是多长？",
+    "entity": "先天性动脉导管未闭",
+    "entity_type": "disease",
+    "expected_type": "disease_lasttime",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 5,
+    "question": "患了支气管肺炎之后会有哪些现象？",
+    "entity": "支气管肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_symptom",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 6,
+    "question": "什么人群容易患先天性动静脉瘘？",
+    "entity": "先天性动静脉瘘",
+    "entity_type": "disease",
+    "expected_type": "disease_easyget",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 7,
+    "question": "出现颈背疼痛是什么病？",
+    "entity": "颈背疼痛",
+    "entity_type": "symptom",
+    "expected_type": "symptom_disease",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 8,
+    "question": "指(趾)肿胀是哪些疾病的症状？",
+    "entity": "指(趾)肿胀",
+    "entity_type": "symptom",
+    "expected_type": "symptom_disease",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 9,
+    "question": "怎样才能避免得三房心？",
+    "entity": "三房心",
+    "entity_type": "disease",
+    "expected_type": "disease_prevent",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 10,
+    "question": "老年肺炎怎么治疗？",
+    "entity": "老年肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_cureway",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 11,
+    "question": "过敏性肺炎要几年才能痊愈？",
+    "entity": "过敏性肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_lasttime",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 12,
+    "question": "胸降主动脉动脉瘤有哪些症状？",
+    "entity": "胸降主动脉动脉瘤",
+    "entity_type": "disease",
+    "expected_type": "disease_symptom",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 13,
+    "question": "老年肺炎多少天能好？",
+    "entity": "老年肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_lasttime",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 14,
+    "question": "肺出血－肾炎综合征患者适合吃什么食物？",
+    "entity": "肺出血－肾炎综合征",
+    "entity_type": "disease",
+    "expected_type": "disease_do_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 15,
+    "question": "小儿急性支气管炎怎么治疗？",
+    "entity": "小儿急性支气管炎",
+    "entity_type": "disease",
+    "expected_type": "disease_cureway",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 16,
+    "question": "雷诺病需要做哪些检查？",
+    "entity": "雷诺病",
+    "entity_type": "disease",
+    "expected_type": "disease_check",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 17,
+    "question": "呼吸道合胞病毒肺炎怎么预防？",
+    "entity": "呼吸道合胞病毒肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_prevent",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 18,
+    "question": "得了小儿高血压怎么办？",
+    "entity": "小儿高血压",
+    "entity_type": "disease",
+    "expected_type": "disease_cureway",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 19,
+    "question": "肺水肿忌口哪些食物？",
+    "entity": "肺水肿",
+    "entity_type": "disease",
+    "expected_type": "disease_not_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 20,
+    "question": "哮喘性肺嗜酸粒细胞浸润症患者适合吃什么食物？",
+    "entity": "哮喘性肺嗜酸粒细胞浸润症",
+    "entity_type": "disease",
+    "expected_type": "disease_do_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 21,
+    "question": "得了三尖瓣狭窄可以吃哪些食物？",
+    "entity": "三尖瓣狭窄",
+    "entity_type": "disease",
+    "expected_type": "disease_do_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 22,
+    "question": "得了肺炎杆菌肺炎要忌口什么？",
+    "entity": "肺炎杆菌肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_not_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 23,
+    "question": "预防肺炎性假瘤有什么方法？",
+    "entity": "肺炎性假瘤",
+    "entity_type": "disease",
+    "expected_type": "disease_prevent",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 24,
+    "question": "胃不好经常反酸烧心能吃什么",
+    "entity": "胃炎",
+    "entity_type": null,
+    "expected_type": "disease_do_food",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 25,
+    "question": "房室传导阻滞的易感人群是哪些？",
+    "entity": "房室传导阻滞",
+    "entity_type": "disease",
+    "expected_type": "disease_easyget",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 26,
+    "question": "得胸主动脉夹层动脉瘤的原因有哪些？",
+    "entity": "胸主动脉夹层动脉瘤",
+    "entity_type": "disease",
+    "expected_type": "disease_cause",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 27,
+    "question": "今天天气不错适合出去玩",
+    "entity": null,
+    "entity_type": null,
+    "expected_type": null,
+    "expected_source": "none",
+    "category": "colloquial"
+  },
+  {
+    "id": 28,
+    "question": "发烧39度吃什么退烧快",
+    "entity": "发烧",
+    "entity_type": null,
+    "expected_type": "disease_drug",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 29,
+    "question": "诊断小儿肺炎需要什么检查项目？",
+    "entity": "小儿肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_check",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 30,
+    "question": "心律失常是怎么导致的？",
+    "entity": "心律失常",
+    "entity_type": "disease",
+    "expected_type": "disease_cause",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 31,
+    "question": "哪些药物对非典有效？",
+    "entity": "非典",
+    "entity_type": "disease",
+    "expected_type": "disease_drug",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 32,
+    "question": "禽流感会有什么表现？",
+    "entity": "禽流感",
+    "entity_type": "disease",
+    "expected_type": "disease_symptom",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 33,
+    "question": "哪些药物对克山病有效？",
+    "entity": "克山病",
+    "entity_type": "disease",
+    "expected_type": "disease_drug",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 34,
+    "question": "患了肺栓塞之后会有哪些现象？",
+    "entity": "肺栓塞",
+    "entity_type": "disease",
+    "expected_type": "disease_symptom",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 35,
+    "question": "治疗甲亢的方法有哪些？",
+    "entity": "甲亢",
+    "entity_type": "disease",
+    "expected_type": "disease_cureway",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 36,
+    "question": "小儿感冒是如何形成的？",
+    "entity": "小儿感冒",
+    "entity_type": "disease",
+    "expected_type": "disease_cause",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 37,
+    "question": "三尖瓣狭窄会并发哪些疾病？",
+    "entity": "三尖瓣狭窄",
+    "entity_type": "disease",
+    "expected_type": "disease_acompany",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 38,
+    "question": "甲亢的并发症有什么？",
+    "entity": "甲亢",
+    "entity_type": "disease",
+    "expected_type": "disease_acompany",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 39,
+    "question": "热带性肺嗜酸粒细胞浸润症的疗法是什么？",
+    "entity": "热带性肺嗜酸粒细胞浸润症",
+    "entity_type": "disease",
+    "expected_type": "disease_cureway",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 40,
+    "question": "心肌梗死病人饮食上要注意什么？",
+    "entity": "心肌梗死",
+    "entity_type": "disease",
+    "expected_type": "disease_do_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 41,
+    "question": "治高血压危象应该吃什么药？",
+    "entity": "高血压危象",
+    "entity_type": "disease",
+    "expected_type": "disease_drug",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 42,
+    "question": "胸主动脉夹层动脉瘤的主要症状是什么？",
+    "entity": "胸主动脉夹层动脉瘤",
+    "entity_type": "disease",
+    "expected_type": "disease_symptom",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 43,
+    "question": "眼睛看东西越来越模糊了",
+    "entity": "视力减退",
+    "entity_type": null,
+    "expected_type": "symptom_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 44,
+    "question": "关节酸酸的，下楼梯特别疼",
+    "entity": "关节疼痛",
+    "entity_type": null,
+    "expected_type": "symptom_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 45,
+    "question": "窦性停搏是怎么导致的？",
+    "entity": "窦性停搏",
+    "entity_type": "disease",
+    "expected_type": "disease_cause",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 46,
+    "question": "预防细菌性肺炎有什么方法？",
+    "entity": "细菌性肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_prevent",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 47,
+    "question": "新生儿湿肺有哪些并发症？",
+    "entity": "新生儿湿肺",
+    "entity_type": "disease",
+    "expected_type": "disease_acompany",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 48,
+    "question": "哪类人群易发高血压危象？",
+    "entity": "高血压危象",
+    "entity_type": "disease",
+    "expected_type": "disease_easyget",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 49,
+    "question": "血压有点高，需要吃药吗",
+    "entity": "高血压",
+    "entity_type": null,
+    "expected_type": "disease_drug",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 50,
+    "question": "得了酒精性心肌病可以吃哪些食物？",
+    "entity": "酒精性心肌病",
+    "entity_type": "disease",
+    "expected_type": "disease_do_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 51,
+    "question": "最近脸上冒了好多痘，还有点发烧",
+    "entity": "痤疮",
+    "entity_type": null,
+    "expected_type": "symptom_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 52,
+    "question": "肝不好平时要注意哪些",
+    "entity": "肝炎",
+    "entity_type": null,
+    "expected_type": "disease_do_food",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 53,
+    "question": "得呼吸性细支气管相关的间质性肺疾病的原因有哪些？",
+    "entity": "呼吸性细支气管相关的间质性肺疾病",
+    "entity_type": "disease",
+    "expected_type": "disease_cause",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 54,
+    "question": "房室管畸形的易感人群是哪些？",
+    "entity": "房室管畸形",
+    "entity_type": "disease",
+    "expected_type": "disease_easyget",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 55,
+    "question": "得了呼吸道合胞病毒肺炎要忌口什么？",
+    "entity": "呼吸道合胞病毒肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_not_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 56,
+    "question": "最近老是心跳很快很乱，喘不上气",
+    "entity": "心悸",
+    "entity_type": null,
+    "expected_type": "symptom_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 57,
+    "question": "怎么防止先天性主动脉缩窄发生？",
+    "entity": "先天性主动脉缩窄",
+    "entity_type": "disease",
+    "expected_type": "disease_prevent",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 58,
+    "question": "做了个心电图显示不正常是什么病",
+    "entity": "心电图",
+    "entity_type": null,
+    "expected_type": "check_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 59,
+    "question": "哪类人群易发衣原体肺炎？",
+    "entity": "衣原体肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_easyget",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 60,
+    "question": "铍中毒怎么治疗？",
+    "entity": "铍中毒",
+    "entity_type": "disease",
+    "expected_type": "disease_cureway",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 61,
+    "question": "三尖瓣闭锁不能吃哪些东西？",
+    "entity": "三尖瓣闭锁",
+    "entity_type": "disease",
+    "expected_type": "disease_not_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 62,
+    "question": "治疗限制型心肌病的方法有哪些？",
+    "entity": "限制型心肌病",
+    "entity_type": "disease",
+    "expected_type": "disease_cureway",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 63,
+    "question": "嗓子里感觉有东西堵着，咽不下去",
+    "entity": "吞咽困难",
+    "entity_type": null,
+    "expected_type": "symptom_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 64,
+    "question": "牙齿神经痛可能是哪种疾病？",
+    "entity": "牙齿神经痛",
+    "entity_type": "symptom",
+    "expected_type": "symptom_disease",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 65,
+    "question": "得了感染性心内膜炎要忌口什么？",
+    "entity": "感染性心内膜炎",
+    "entity_type": "disease",
+    "expected_type": "disease_not_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 66,
+    "question": "肺炎的并发症有什么？",
+    "entity": "肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_acompany",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 67,
+    "question": "咳嗽伴哮鸣音是哪些疾病的症状？",
+    "entity": "咳嗽伴哮鸣音",
+    "entity_type": "symptom",
+    "expected_type": "symptom_disease",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 68,
+    "question": "限制型心肌病需要做哪些检查？",
+    "entity": "限制型心肌病",
+    "entity_type": "disease",
+    "expected_type": "disease_check",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 69,
+    "question": "出现淋巴结肿大是什么病？",
+    "entity": "淋巴结肿大",
+    "entity_type": "symptom",
+    "expected_type": "symptom_disease",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 70,
+    "question": "心房扑动与心房颤动忌口哪些食物？",
+    "entity": "心房扑动与心房颤动",
+    "entity_type": "disease",
+    "expected_type": "disease_not_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 71,
+    "question": "检查完全性肺静脉异位回流需要做什么项目？",
+    "entity": "完全性肺静脉异位回流",
+    "entity_type": "disease",
+    "expected_type": "disease_check",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 72,
+    "question": "冠心病的预防措施有哪些？",
+    "entity": "冠心病",
+    "entity_type": "disease",
+    "expected_type": "disease_prevent",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 73,
+    "question": "为什么会得心肌梗塞并发心室间隔穿破？",
+    "entity": "心肌梗塞并发心室间隔穿破",
+    "entity_type": "disease",
+    "expected_type": "disease_cause",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 74,
+    "question": "Goodpasture综合征的主要症状是什么？",
+    "entity": "Goodpasture综合征",
+    "entity_type": "disease",
+    "expected_type": "disease_symptom",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 75,
+    "question": "哪类人群易发变应性血管炎？",
+    "entity": "变应性血管炎",
+    "entity_type": "disease",
+    "expected_type": "disease_easyget",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 76,
+    "question": "检查急性呼吸衰竭需要做什么项目？",
+    "entity": "急性呼吸衰竭",
+    "entity_type": "disease",
+    "expected_type": "disease_check",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 77,
+    "question": "医生说要查个血，是检查什么",
+    "entity": "血液检查",
+    "entity_type": null,
+    "expected_type": "check_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 78,
+    "question": "肺炎性假瘤有哪些并发症？",
+    "entity": "肺炎性假瘤",
+    "entity_type": "disease",
+    "expected_type": "disease_acompany",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 79,
+    "question": "胸主动脉夹层动脉瘤会并发哪些疾病？",
+    "entity": "胸主动脉夹层动脉瘤",
+    "entity_type": "disease",
+    "expected_type": "disease_acompany",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 80,
+    "question": "头疼可以吃什么止痛药",
+    "entity": "头痛",
+    "entity_type": null,
+    "expected_type": "disease_drug",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 81,
+    "question": "心脏神经官能症怎么预防？",
+    "entity": "心脏神经官能症",
+    "entity_type": "disease",
+    "expected_type": "disease_prevent",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 82,
+    "question": "治细菌性肺炎有哪些药？",
+    "entity": "细菌性肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_drug",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 83,
+    "question": "感染性心内膜炎患者适合吃什么食物？",
+    "entity": "感染性心内膜炎",
+    "entity_type": "disease",
+    "expected_type": "disease_do_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 84,
+    "question": "先天性二尖瓣畸形同时还会有哪些病？",
+    "entity": "先天性二尖瓣畸形",
+    "entity_type": "disease",
+    "expected_type": "disease_acompany",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 85,
+    "question": "我骨头很脆容易骨折，应该补什么",
+    "entity": "骨质疏松",
+    "entity_type": null,
+    "expected_type": "disease_do_food",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 86,
+    "question": "肚子一直咕咕叫还拉肚子是怎么回事",
+    "entity": "腹泻",
+    "entity_type": null,
+    "expected_type": "symptom_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 87,
+    "question": "诊断心肌梗塞并发二尖瓣关闭不全需要什么检查项目？",
+    "entity": "心肌梗塞并发二尖瓣关闭不全",
+    "entity_type": "disease",
+    "expected_type": "disease_check",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 88,
+    "question": "我头特别晕，站不稳，这是啥病啊",
+    "entity": "头晕",
+    "entity_type": null,
+    "expected_type": "symptom_disease",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 89,
+    "question": "得百日咳的原因有哪些？",
+    "entity": "百日咳",
+    "entity_type": "disease",
+    "expected_type": "disease_cause",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 90,
+    "question": "睡眠一直不好，怎么治才好",
+    "entity": "失眠",
+    "entity_type": null,
+    "expected_type": "disease_cureway",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 91,
+    "question": "肺出血－肾炎综合征可以用什么药？",
+    "entity": "肺出血－肾炎综合征",
+    "entity_type": "disease",
+    "expected_type": "disease_drug",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 92,
+    "question": "什么人群容易患免疫缺陷者肺炎？",
+    "entity": "免疫缺陷者肺炎",
+    "entity_type": "disease",
+    "expected_type": "disease_easyget",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 93,
+    "question": "特发性肺纤维化不能吃哪些东西？",
+    "entity": "特发性肺纤维化",
+    "entity_type": "disease",
+    "expected_type": "disease_not_food",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 94,
+    "question": "心脏不太好要避免做什么运动",
+    "entity": "心脏病",
+    "entity_type": null,
+    "expected_type": "disease_prevent",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 95,
+    "question": "怎么样才能不得感冒",
+    "entity": "感冒",
+    "entity_type": null,
+    "expected_type": "disease_prevent",
+    "expected_source": "semantic",
+    "category": "colloquial"
+  },
+  {
+    "id": 96,
+    "question": "单纯性肺嗜酸粒细胞浸润症有哪些症状？",
+    "entity": "单纯性肺嗜酸粒细胞浸润症",
+    "entity_type": "disease",
+    "expected_type": "disease_symptom",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 97,
+    "question": "Goodpasture综合征多少天能好？",
+    "entity": "Goodpasture综合征",
+    "entity_type": "disease",
+    "expected_type": "disease_lasttime",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 98,
+    "question": "治新生儿呼吸暂停有哪些药？",
+    "entity": "新生儿呼吸暂停",
+    "entity_type": "disease",
+    "expected_type": "disease_drug",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 99,
+    "question": "风湿性二尖瓣狭窄需要几个月治疗？",
+    "entity": "风湿性二尖瓣狭窄",
+    "entity_type": "disease",
+    "expected_type": "disease_lasttime",
+    "expected_source": "rule",
+    "category": "standard"
+  },
+  {
+    "id": 100,
+    "question": "先天性风疹怎么检查出来？",
+    "entity": "先天性风疹",
+    "entity_type": "disease",
+    "expected_type": "disease_check",
+    "expected_source": "rule",
+    "category": "standard"
+  }
+]
